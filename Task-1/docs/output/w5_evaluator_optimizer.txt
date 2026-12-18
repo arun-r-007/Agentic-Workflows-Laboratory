@@ -1,0 +1,21 @@
+╭──────────────────────────────────────────────────────────────────────────────────────────────────╮
+│  WORKFLOW 5 · EVALUATOR-OPTIMIZER                                                                │
+│  Generate → evaluate → revise loop until PASS                                                    │
+│  model: mock (offline fake replies)                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+  flow  task → [generate] → [evaluate] → FAIL? revise with feedback → ... → PASS
+[input] Explain what an API is.
+[criteria] accurate, under 100 words, and includes one concrete example
+
+▌ Round 1/4 · Generator  7 words · 0.0s
+│ [mock reply] Explain what an API is.
+[evaluator]  FAIL  add a concrete example
+
+▌ Round 2/4 · Generator  7 words · 0.0s
+│ [mock reply] Improve your answer. ... (revised)
+[evaluator]  PASS  looks good
+
+▌ FINAL RESULT
+│ [mock reply] Improve your answer. ... (revised)
+
+✔ Done in 0.0s

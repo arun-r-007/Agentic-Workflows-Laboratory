@@ -1,0 +1,56 @@
+[35m╭──────────────────────────────────────────────────────────────────────────────────────────────────╮[0m
+[35m│[0m  [1;37mWORKFLOW 2 · ROUTING[0m                                                                            [35m│[0m
+[35m│[0m  [90mClassify the input, then send it to a specialised prompt[0m                                        [35m│[0m
+[35m│[0m  [36mmodel: nvidia/nemotron-3.5-lightning:free  (openrouter)[0m                                         [35m│[0m
+[35m╰──────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+[1;90m  flow  [0m[3;90mmessage → [classify] → billing | technical | general specialist[0m
+
+[33m▌ [0m[1;33mMessage 1/3[0m  [90m2.3s[0m
+[1;37m[customer][0m [3m"I was charged twice for my subscription, I want a refund."[0m
+[1;33m[router][0m → [1;7;33m BILLING [0m specialist
+[33m│[39m I understand you've been charged twice for your subscription and you'd like a refund. To process
+[33m│[39m this for you, I'll need some details to locate your account and investigate the duplicate charge.
+[33m│[39m 
+[33m│[39m Could you please provide:
+[33m│[39m [1;33m1.[0m [1mYour account email or customer ID[22m
+[33m│[39m [1;33m2.[0m [1mThe date of the duplicate charge(s)[22m
+[33m│[39m [1;33m3.[0m [1mThe amount charged[22m
+[33m│[39m 
+[33m│[39m Once I have this information, I can look into your billing history and initiate the refund process
+[33m│[39m if a duplicate charge is confirmed.
+
+[35m▌ [0m[1;35mMessage 2/3[0m  [90m4.3s[0m
+[1;37m[customer][0m [3m"The app shows an error and crashes when I login."[0m
+[1;35m[router][0m → [1;7;35m TECHNICAL [0m specialist
+[35m│[39m Here are the steps to troubleshoot the crash you are experiencing.
+[35m│[39m 
+[35m│[39m [1mImportant:[22m Since you did not provide the app name, device type, or error message, these steps
+[35m│[39m cover the most common causes for login crashes across most applications.
+[35m│[39m 
+[35m│[39m [1;35m1.[0m [1mRestart the Application:[22m Close the app completely (swipe it away from your recent apps list on
+[35m│[39m    mobile or exit via the File menu on desktop) and reopen it. This clears temporary glitches that
+[35m│[39m    often cause crashes during the authentication process.
+[35m│[39m [1;35m2.[0m [1mCheck for Updates:[22m Go to your device's app store (Google Play, Apple App Store) or the app's
+[35m│[39m    website and check if an update is available. Developers frequently release patches to fix bugs
+[35m│[39m    related to login authentication.
+[35m│[39m [1;35m3.[0m [1mClear Cache and Data (Mobile/Tablet only):[22m
+[35m│[39m     [1;35m•[0m Go to your device [1mSettings[22m > [1mApps[22m > [Select the App].
+[35m│[39m     [1;35m•[0m Tap [1mStorage[22m > [1mClear Cache[22m.
+[35m│[39m     [1;35m•[0m If the issue persists, tap [1mClear Data[22m (Note: This may log you out or reset preferences,
+[35m│[39m       requiring you to re-enter your login credentials).
+[35m│[39m [1;35m4.[0m [1mVerify Credentials:[22m Ensure your username and password are correct. If you have recently changed
+[35m│[39m    your password, try resetting it via the "Forgot Password" link on the login screen.
+[35m│[39m [1;35m5.[0m [1mCheck Server Status:[22m Visit the app's official website or social media channels to see if there
+[35m│[39m    are any reported outages or server maintenance periods that might be preventing successful
+[35m│[39m    logins.
+[35m│[39m [1;35m6.[0m [1mReinstall the App:[22m If the above steps fail, uninstall the application completely and download
+[35m│[39m    the latest version fresh from the app store. This replaces any corrupted preference files that
+[35m│[39m    may be causing the crash.
+
+[34m▌ [0m[1;34mMessage 3/3[0m  [90m1.2s[0m
+[1;37m[customer][0m [3m"What are your opening hours?"[0m
+[1;34m[router][0m → [1;7;34m GENERAL [0m specialist
+[34m│[39m As an AI, I don't have opening hours. I'm available 24/7 to help with questions, tasks, or
+[34m│[39m conversations whenever you need assistance. Feel free to reach out anytime!
+
+[1;32m✔ Done in 7.8s[0m

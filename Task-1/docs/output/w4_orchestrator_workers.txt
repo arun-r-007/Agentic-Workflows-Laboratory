@@ -1,0 +1,163 @@
+╭──────────────────────────────────────────────────────────────────────────────────────────────────╮
+│  WORKFLOW 4 · ORCHESTRATOR-WORKERS                                                               │
+│  LLM plans subtasks at run time, workers do them, results merged                                 │
+│  model: nvidia/nemotron-3.5-lightning:free  (openrouter)                                         │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+  flow  task → [orchestrator plans] → workers (parallel) → [synthesiser] → result
+[input] Write a short briefing on electric cars
+
+▌ Step 1 · Orchestrator plan  2 subtasks · 1.1s
+  1.  RESEARCHER   Gather data on electric car technology, market trends, and key features.
+  2.  WRITER   Draft a concise briefing document summarizing the research findings.
+
+▌ Step 2 · Workers  ran in parallel · 11.5s
+
+▌ Researcher — Gather data on electric car technology, market trends, and key features.
+│ Here is a comprehensive overview of electric car technology, current market trends, and key
+│ features.
+│ 
+│ 1. Electric Car Technology
+│ 
+│ Electric vehicles (EVs) operate using electricity stored in batteries to power electric motors,
+│ eliminating the need for internal combustion engines.
+│ 
+│ Powertrain & Motors
+│ • Electric Motor: Most EVs use either AC induction motors or Permanent Magnet Synchronous Motors
+│   (PMSM). These motors provide instant torque, resulting in faster acceleration compared to
+│   gasoline engines.
+│ • Regenerative Braking: A key technology that captures kinetic energy usually lost during braking
+│   and feeds it back into the battery, improving overall efficiency and extending range.
+│ 
+│ Battery Technology
+│ • Lithium-Ion (Li-ion): The industry standard. These batteries offer a high energy density (more
+│   range for less weight) and are rechargeable.
+│ • Solid-State Batteries: Considered the "next big leap." These replace the liquid electrolyte with
+│   a solid material, promising higher energy density, faster charging times, and improved safety
+│   (reduced fire risk).
+│ • Battery Management System (BMS): An electronic system that monitors and manages the battery’s
+│   state-of-charge, temperature, and voltage to ensure safety and longevity.
+│ 
+│ Charging Infrastructure
+│ • Level 1 (AC 120V): Standard household outlet; adds roughly 3–5 miles of range per hour.
+│ • Level 2 (AC 240V): Home chargers or public stations; adds 15–30 miles of range per hour.
+│ • DC Fast Charging (Level 3): Public "superchargers" that bypass the car’s onboard charger to
+│   deliver direct current to the battery; can add 60–200 miles of range in 20–30 minutes.
+│ 
+│ ──────────────────────────────────────────────────────────────────────────────────────────────
+│ 
+│ 2. Market Trends
+│ 
+│ The EV market is currently undergoing rapid transformation, moving from early adoption to
+│ mainstream volume.
+│ 
+│ Adoption & Sales Growth
+│ • Global Penetration: EV sales are growing double-digit percentages year-over-year. In many major
+│   markets (Europe, China, US), EVs now represent a significant percentage of new car
+│   registrations.
+│ • Market Diversification: The market has expanded beyond compact cars. Segments now include luxury
+│   sedans, SUVs, pickup trucks (e.g., Ford F-150 Lightning, Cybertruck), and performance sports
+│   cars.
+│ 
+│ Pricing and Affordability
+│ • Price Parity: Analysts predict that EVs will reach price parity with internal combustion engine
+│   (ICE) vehicles by the mid-2020s, largely due to falling battery costs.
+│ • Used Market: As leases expire, the used EV market is growing, making older technology more
+│   accessible to budget-conscious consumers.
+│ 
+│ Policy and Regulation
+│ • Government Incentives: Tax credits, rebates, and exemptions from congestion charges are driving
+│   sales, though many governments are gradually phasing out these subsidies as the market matures.
+│ • ICE Bans: Several countries and regions (including the UK, California, and the EU) have set
+│   target dates to ban the sale of new fossil fuel cars, typically between 2030 and 2035.
+│ 
+│ Supply Chain & Raw Materials
+│ • Battery Sourcing: There is significant focus on securing supplies of lithium, cobalt, and
+│   nickel. This has led to increased interest in recycling "black mass" from old batteries and
+│   developing chemistries that reduce reliance on rare materials.
+│ 
+│ ──────────────────────────────────────────────────────────────────────────────────────────────
+│ 
+│ 3. Key Features
+│ 
+│ Modern EVs differentiate themselves through software, performance, and interior design.
+│ 
+│ Performance Characteristics
+│ • Instant Torque: Electric motors deliver maximum torque from 0 RPM, making EVs feel "peppy" and
+│   responsive in city driving and off-the-line acceleration.
+│ • Low Center of Gravity: Batteries are typically housed in a flat "skateboard" chassis design.
+│   This lowers the car's center of gravity, improving handling and stability compared to top-heavy
+│   SUVs.
+│ • One-Pedal Driving: Many EVs allow drivers to slow down or stop using only the accelerator pedal
+│   by lifting off, utilizing strong regenerative braking.
+│ 
+│ Interior & Tech Features
+│ • Minimalist Dashboards: To reduce weight and aerodynamic drag, many EVs feature sparse interiors
+│   with large central touchscreens replacing traditional instrument clusters and HVAC vents.
+│ • Over-the-Air (OTA) Updates: Similar to smartphones, many EVs receive software updates
+│   wirelessly. This can improve range, fix bugs, or add new features (like video streaming or video
+│   games) without the customer needing to visit a dealership.
+│ • Connected Services: Apps allow owners to pre-condition the cabin temperature (heating/cooling)
+│   while the car is still plugged in, preserving battery range for driving.
+│ 
+│ Safety & Autonomy
+│ • Safety Ratios: Due to the absence of a heavy engine block in the front, EVs often score highly
+│   in frontal crash tests.
+│ • Driver Assistance: Most new EVs come standard with advanced driver-assistance systems (ADAS),
+│   including lane keeping, adaptive cruise control, and automated parking.
+
+▌ Writer — Draft a concise briefing document summarizing the research findings.
+│ To provide a concise briefing document, I need some context regarding the research topic. Could
+│ you please specify the subject area or provide the key findings you would like summarized?
+│ 
+│ Once you provide the details, I will structure the briefing with the following sections:
+│ • Objective: The goal of the research.
+│ • Key Findings: The most significant results.
+│ • Implications/Recommendations: The practical application of the data.
+│ • Conclusion: A final takeaway.
+[synthesiser] combined 2 results in 5.3s
+
+▌ FINAL RESULT
+│ Briefing on Electric Cars
+│ 
+│ Objective
+│ To provide a comprehensive overview of the current state of electric vehicle (EV) technology, the
+│ dynamics of the global market, and the defining features shaping consumer adoption.
+│ 
+│ Key Findings
+│ 
+│ Technology
+│ Electric vehicles operate by storing electricity in lithium-ion batteries to power electric
+│ motors. Key technological advancements include regenerative braking, which recaptures energy
+│ during deceleration, and the emergence of solid-state batteries, which promise longer range and
+│ faster charging. The industry is currently standardizing three levels of charging infrastructure:
+│ Level 1 (home outlets), Level 2 (public stations), and DC Fast Charging (superchargers).
+│ 
+│ Market Trends
+│ The EV market has transitioned from early adoption to mainstream volume, driven by rapid sales
+│ growth and policy mandates. Major regions including Europe, China, and the US have set targets to
+│ ban the sale of new fossil fuel cars between 2030 and 2035. While price parity with traditional
+│ vehicles is anticipated by the mid-2020s due to falling battery costs, the market is diversifying
+│ to include trucks and SUVs. Supply chain stability regarding lithium and cobalt remains a critical
+│ focus for manufacturers.
+│ 
+│ Key Features
+│ Modern EVs are distinguished by their performance and software integration. Key features include
+│ instant torque for rapid acceleration, a low center of gravity for improved handling, and
+│ "one-pedal driving" capabilities. Interior designs are increasingly minimalist, featuring large
+│ touchscreens and Over-the-Air (OTA) updates that allow wireless software improvements. Standard
+│ safety packages typically include advanced driver-assistance systems (ADAS), and the absence of a
+│ front engine often results in high safety ratings.
+│ 
+│ Implications/Recommendations
+│ The EV sector is poised for significant growth, necessitating continued investment in charging
+│ infrastructure and battery recycling to address raw material shortages. Consumers should consider
+│ the total cost of ownership, including potential savings on fuel and maintenance, while remaining
+│ aware of regional incentives that can reduce upfront purchase prices.
+│ 
+│ Conclusion
+│ Electric cars represent a fundamental shift in automotive technology, offering environmental
+│ benefits and performance advantages. As battery costs decline and infrastructure expands, EVs are
+│ transitioning from a niche market to a primary mode of transportation, signaling a definitive move
+│ toward sustainable mobility.
+
+✔ Done in 17.9s

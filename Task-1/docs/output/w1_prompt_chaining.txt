@@ -1,0 +1,70 @@
+╭──────────────────────────────────────────────────────────────────────────────────────────────────╮
+│  WORKFLOW 1 · PROMPT CHAINING                                                                    │
+│  Fixed steps; each output feeds the next, with a gate check                                      │
+│  model: nvidia/nemotron-3.5-lightning:free  (openrouter)                                         │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+  flow  topic → [outline] → gate → [draft] → [polish] → result
+[input] why renewable energy matters
+
+▌ Step 1/3 · Outline  2.7s
+│ Here is a 3-point outline for a short article on why renewable energy matters:
+│ 
+│ 1. Environmental Impact & Climate Mitigation
+│     • Discuss how renewable energy sources (solar, wind, hydro) drastically reduce greenhouse gas
+│       emissions compared to fossil fuels.
+│     • Explain their role in slowing global warming and reducing air pollution.
+│ 
+│ 2. Economic Benefits & Energy Security
+│     • Highlight the shift toward energy independence by utilizing locally available natural
+│       resources.
+│     • Discuss job creation in new industries and the long-term cost stability of renewable power
+│       versus volatile fossil fuel markets.
+│ 
+│ 3. Technological Advancement & Future Resilience
+│     • Explore how the transition to renewables drives innovation in storage, smart grids, and
+│       efficiency.
+│     • Argue that investing in these technologies is essential for building a sustainable and
+│       resilient energy infrastructure for future generations.
+[gate]  PASS  outline looks OK, continuing
+
+▌ Step 2/3 · Draft  2.2s
+│ Powering a Sustainable Future
+│ 
+│ Renewable energy is at the forefront of the fight against climate change. Sources like solar,
+│ wind, and hydro offer a clean alternative to fossil fuels, drastically reducing greenhouse gas
+│ emissions. This shift is vital for slowing global warming and improving air quality, promising a
+│ healthier planet for all.
+│ 
+│ Beyond the environment, renewables drive significant economic growth. By harnessing locally
+│ available natural resources, nations can achieve greater energy independence, reducing reliance on
+│ imported fuels. This transition creates millions of new jobs in emerging industries and offers
+│ long-term cost stability, insulating economies from the volatile price swings of traditional
+│ energy markets.
+│ 
+│ Finally, the move toward renewables fuels technological innovation. The necessity of efficient
+│ storage solutions and smart grids drives advancements in battery technology and energy management.
+│ Investing in these technologies is not just an environmental imperative; it is essential for
+│ building a resilient infrastructure that can withstand future challenges, ensuring a sustainable
+│ energy landscape for generations to come.
+
+▌ Step 3/3 · Polish  →  FINAL RESULT  1.4s
+│ Powering a Sustainable Future
+│ 
+│ Renewable energy sits at the forefront of the fight against climate change. Sources like solar,
+│ wind, and hydro offer a clean alternative to fossil fuels, drastically reducing greenhouse gas
+│ emissions. This shift is vital for slowing global warming and improving air quality, promising a
+│ healthier planet for all.
+│ 
+│ Beyond the environment, renewables drive significant economic growth. By harnessing locally
+│ available natural resources, nations can achieve greater energy independence, reducing reliance on
+│ imported fuels. This transition creates millions of new jobs in emerging industries and offers
+│ long-term cost stability, insulating economies from the volatile price swings of traditional
+│ energy markets.
+│ 
+│ Finally, the move toward renewables fuels technological innovation. The necessity of efficient
+│ storage solutions and smart grids drives advancements in battery technology and energy management.
+│ Investing in these technologies is not just an environmental imperative; it is essential for
+│ building resilient infrastructure that can withstand future challenges, ensuring a sustainable
+│ energy landscape for generations to come.
+
+✔ Done in 6.4s

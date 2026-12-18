@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="872" height="740" viewBox="0 0 872 740" font-family="Consolas, 'Cascadia Mono', Menlo, monospace" font-size="14">
+<rect width="100%" height="100%" rx="10" fill="#1e1e2e"/>
+<rect width="100%" height="30" rx="10" fill="#2b2b3c"/>
+<rect y="20" width="100%" height="10" fill="#2b2b3c"/>
+<circle cx="18" cy="15" r="6" fill="#ff5f57"/><circle cx="38" cy="15" r="6" fill="#febc2e"/><circle cx="58" cy="15" r="6" fill="#28c840"/>
+<text x="436.0" y="20" fill="#9a9a9a" text-anchor="middle" font-size="13">python w3_parallelization.py</text>
+<text x="16.0" y="54" fill="#d670d6" textLength="840.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">╭──────────────────────────────────────────────────────────────────────────────────────────────────╮</text>
+<text x="16.0" y="73" fill="#d670d6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="73" fill="#d4d4d4" xml:space="preserve">  </text>
+<text x="41.2" y="73" fill="#e5e5e5" font-weight="bold" textLength="235.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">WORKFLOW 3 · PARALLELIZATION</text>
+<text x="276.4" y="73" fill="#d4d4d4" xml:space="preserve">                                                                    </text>
+<text x="847.6" y="73" fill="#d670d6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="16.0" y="92" fill="#d670d6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="92" fill="#d4d4d4" xml:space="preserve">  </text>
+<text x="41.2" y="92" fill="#8a8a8a" textLength="319.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Run calls at once: sectioning + voting</text>
+<text x="360.4" y="92" fill="#d4d4d4" xml:space="preserve">                                                          </text>
+<text x="847.6" y="92" fill="#d670d6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="16.0" y="111" fill="#d670d6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="111" fill="#d4d4d4" xml:space="preserve">  </text>
+<text x="41.2" y="111" fill="#29b8db" textLength="462.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">model: nvidia/nemotron-3.5-lightning:free  (openrouter)</text>
+<text x="503.2" y="111" fill="#d4d4d4" xml:space="preserve">                                         </text>
+<text x="847.6" y="111" fill="#d670d6" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="16.0" y="130" fill="#d670d6" textLength="840.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">╰──────────────────────────────────────────────────────────────────────────────────────────────────╯</text>
+<text x="16.0" y="168" fill="#29b8db" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▌ </text>
+<text x="32.8" y="168" fill="#29b8db" font-weight="bold" textLength="159.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Part A · Sectioning</text>
+<text x="192.4" y="168" fill="#d4d4d4" xml:space="preserve">  </text>
+<text x="209.2" y="168" fill="#8a8a8a" textLength="159.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">3 calls in parallel</text>
+<text x="16.0" y="187" fill="#8a8a8a" font-weight="bold" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  flow  </text>
+<text x="83.2" y="187" fill="#8a8a8a" font-style="italic" textLength="529.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">product → [pros] [cons] [customers] (same time) → joined report</text>
+<text x="16.0" y="206" fill="#d670d6" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">[input]</text>
+<text x="74.8" y="206" fill="#d4d4d4" textLength="252.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> a solar-powered phone charger</text>
+<text x="16.0" y="244" fill="#23d18b" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▌ </text>
+<text x="32.8" y="244" fill="#23d18b" font-weight="bold" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Pros</text>
+<text x="16.0" y="263" fill="#23d18b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="263" fill="#d4d4d4" textLength="823.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> A solar-powered charger offers significant environmental benefits by harnessing renewable energy,</text>
+<text x="16.0" y="282" fill="#23d18b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="282" fill="#d4d4d4" textLength="823.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> reducing dependence on fossil fuels and lowering your carbon footprint. Additionally, it provides</text>
+<text x="16.0" y="301" fill="#23d18b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="301" fill="#d4d4d4" textLength="756.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> unmatched portability and reliability, making it ideal for outdoor adventures, travel, or</text>
+<text x="16.0" y="320" fill="#23d18b" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="320" fill="#d4d4d4" textLength="646.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> emergency situations where access to traditional electricity is unavailable.</text>
+<text x="16.0" y="358" fill="#f14c4c" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▌ </text>
+<text x="32.8" y="358" fill="#f14c4c" font-weight="bold" textLength="33.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Cons</text>
+<text x="16.0" y="377" fill="#f14c4c" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="377" fill="#d4d4d4" textLength="781.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> A solar-powered phone charger often requires ample, direct sunlight to function efficiently,</text>
+<text x="16.0" y="396" fill="#f14c4c" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="396" fill="#d4d4d4" textLength="814.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> making it ineffective on cloudy days or indoors. Additionally, the charging process is typically</text>
+<text x="16.0" y="415" fill="#f14c4c" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="415" fill="#d4d4d4" textLength="798.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> much slower than traditional wired methods, which can be frustrating for users needing a quick</text>
+<text x="16.0" y="434" fill="#f14c4c" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="434" fill="#d4d4d4" textLength="109.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> power boost.</text>
+<text x="16.0" y="472" fill="#3b8eea" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▌ </text>
+<text x="32.8" y="472" fill="#3b8eea" font-weight="bold" textLength="134.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Target Customers</text>
+<text x="16.0" y="491" fill="#3b8eea" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="491" fill="#d4d4d4" textLength="789.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> The primary customers for a solar-powered phone charger are outdoor enthusiasts, campers, and</text>
+<text x="16.0" y="510" fill="#3b8eea" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="510" fill="#d4d4d4" textLength="831.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> hikers who require reliable power in off-grid locations. Additionally, eco-conscious consumers and</text>
+<text x="16.0" y="529" fill="#3b8eea" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="529" fill="#d4d4d4" textLength="831.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> travelers to sunny destinations form a key market segment drawn to the device&#x27;s sustainable energy</text>
+<text x="16.0" y="548" fill="#3b8eea" textLength="8.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">│</text>
+<text x="24.4" y="548" fill="#d4d4d4" textLength="201.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> source and portability.</text>
+<text x="16.0" y="567" fill="#8a8a8a" font-weight="bold" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">[time]</text>
+<text x="66.4" y="567" fill="#d4d4d4" textLength="243.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> all 3 parts finished in 1.3s</text>
+<text x="16.0" y="605" fill="#29b8db" textLength="16.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">▌ </text>
+<text x="32.8" y="605" fill="#29b8db" font-weight="bold" textLength="126.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Part B · Voting</text>
+<text x="158.8" y="605" fill="#d4d4d4" xml:space="preserve">  </text>
+<text x="175.6" y="605" fill="#8a8a8a" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">same question asked 3 times</text>
+<text x="16.0" y="624" fill="#8a8a8a" font-weight="bold" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  flow  </text>
+<text x="83.2" y="624" fill="#8a8a8a" font-style="italic" textLength="487.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">content → [vote] [vote] [vote] (same time) → majority wins</text>
+<text x="16.0" y="643" fill="#d670d6" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">[input]</text>
+<text x="74.8" y="643" fill="#d4d4d4" textLength="428.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> Our new recipe for chocolate cake uses less sugar.</text>
+<text x="16.0" y="662" fill="#29b8db" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">[votes]</text>
+<text x="74.8" y="662" fill="#d4d4d4" xml:space="preserve"> </text>
+<rect x="83.2" y="649" width="50.4" height="17" rx="3" fill="#23d18b"/>
+<text x="83.2" y="662" fill="#1e1e2e" font-weight="bold" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> SAFE </text>
+<text x="133.6" y="662" fill="#d4d4d4" xml:space="preserve">  </text>
+<rect x="150.4" y="649" width="50.4" height="17" rx="3" fill="#23d18b"/>
+<text x="150.4" y="662" fill="#1e1e2e" font-weight="bold" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> SAFE </text>
+<text x="200.8" y="662" fill="#d4d4d4" xml:space="preserve">  </text>
+<rect x="217.6" y="649" width="50.4" height="17" rx="3" fill="#23d18b"/>
+<text x="217.6" y="662" fill="#1e1e2e" font-weight="bold" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> SAFE </text>
+<text x="16.0" y="681" fill="#23d18b" font-weight="bold" textLength="67.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">[result]</text>
+<text x="83.2" y="681" fill="#d4d4d4" xml:space="preserve"> </text>
+<rect x="91.6" y="668" width="50.4" height="17" rx="3" fill="#23d18b"/>
+<text x="91.6" y="681" fill="#1e1e2e" font-weight="bold" textLength="50.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve"> SAFE </text>
+<text x="142.0" y="681" fill="#d4d4d4" textLength="159.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  (3/3 votes, 0.6s)</text>
+<text x="16.0" y="719" fill="#23d18b" font-weight="bold" textLength="117.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">✔ Done in 1.9s</text>
+</svg>

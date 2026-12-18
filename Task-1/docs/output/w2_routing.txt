@@ -1,0 +1,56 @@
+╭──────────────────────────────────────────────────────────────────────────────────────────────────╮
+│  WORKFLOW 2 · ROUTING                                                                            │
+│  Classify the input, then send it to a specialised prompt                                        │
+│  model: nvidia/nemotron-3.5-lightning:free  (openrouter)                                         │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+  flow  message → [classify] → billing | technical | general specialist
+
+▌ Message 1/3  2.3s
+[customer] "I was charged twice for my subscription, I want a refund."
+[router] →  BILLING  specialist
+│ I understand you've been charged twice for your subscription and you'd like a refund. To process
+│ this for you, I'll need some details to locate your account and investigate the duplicate charge.
+│ 
+│ Could you please provide:
+│ 1. Your account email or customer ID
+│ 2. The date of the duplicate charge(s)
+│ 3. The amount charged
+│ 
+│ Once I have this information, I can look into your billing history and initiate the refund process
+│ if a duplicate charge is confirmed.
+
+▌ Message 2/3  4.3s
+[customer] "The app shows an error and crashes when I login."
+[router] →  TECHNICAL  specialist
+│ Here are the steps to troubleshoot the crash you are experiencing.
+│ 
+│ Important: Since you did not provide the app name, device type, or error message, these steps
+│ cover the most common causes for login crashes across most applications.
+│ 
+│ 1. Restart the Application: Close the app completely (swipe it away from your recent apps list on
+│    mobile or exit via the File menu on desktop) and reopen it. This clears temporary glitches that
+│    often cause crashes during the authentication process.
+│ 2. Check for Updates: Go to your device's app store (Google Play, Apple App Store) or the app's
+│    website and check if an update is available. Developers frequently release patches to fix bugs
+│    related to login authentication.
+│ 3. Clear Cache and Data (Mobile/Tablet only):
+│     • Go to your device Settings > Apps > [Select the App].
+│     • Tap Storage > Clear Cache.
+│     • If the issue persists, tap Clear Data (Note: This may log you out or reset preferences,
+│       requiring you to re-enter your login credentials).
+│ 4. Verify Credentials: Ensure your username and password are correct. If you have recently changed
+│    your password, try resetting it via the "Forgot Password" link on the login screen.
+│ 5. Check Server Status: Visit the app's official website or social media channels to see if there
+│    are any reported outages or server maintenance periods that might be preventing successful
+│    logins.
+│ 6. Reinstall the App: If the above steps fail, uninstall the application completely and download
+│    the latest version fresh from the app store. This replaces any corrupted preference files that
+│    may be causing the crash.
+
+▌ Message 3/3  1.2s
+[customer] "What are your opening hours?"
+[router] →  GENERAL  specialist
+│ As an AI, I don't have opening hours. I'm available 24/7 to help with questions, tasks, or
+│ conversations whenever you need assistance. Feel free to reach out anytime!
+
+✔ Done in 7.8s

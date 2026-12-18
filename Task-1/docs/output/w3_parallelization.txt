@@ -1,0 +1,36 @@
+╭──────────────────────────────────────────────────────────────────────────────────────────────────╮
+│  WORKFLOW 3 · PARALLELIZATION                                                                    │
+│  Run calls at once: sectioning + voting                                                          │
+│  model: nvidia/nemotron-3.5-lightning:free  (openrouter)                                         │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+▌ Part A · Sectioning  3 calls in parallel
+  flow  product → [pros] [cons] [customers] (same time) → joined report
+[input] a solar-powered phone charger
+
+▌ Pros
+│ A solar-powered charger offers significant environmental benefits by harnessing renewable energy,
+│ reducing dependence on fossil fuels and lowering your carbon footprint. Additionally, it provides
+│ unmatched portability and reliability, making it ideal for outdoor adventures, travel, or
+│ emergency situations where access to traditional electricity is unavailable.
+
+▌ Cons
+│ A solar-powered phone charger often requires ample, direct sunlight to function efficiently,
+│ making it ineffective on cloudy days or indoors. Additionally, the charging process is typically
+│ much slower than traditional wired methods, which can be frustrating for users needing a quick
+│ power boost.
+
+▌ Target Customers
+│ The primary customers for a solar-powered phone charger are outdoor enthusiasts, campers, and
+│ hikers who require reliable power in off-grid locations. Additionally, eco-conscious consumers and
+│ travelers to sunny destinations form a key market segment drawn to the device's sustainable energy
+│ source and portability.
+[time] all 3 parts finished in 1.3s
+
+▌ Part B · Voting  same question asked 3 times
+  flow  content → [vote] [vote] [vote] (same time) → majority wins
+[input] Our new recipe for chocolate cake uses less sugar.
+[votes]  SAFE    SAFE    SAFE 
+[result]  SAFE   (3/3 votes, 0.6s)
+
+✔ Done in 1.9s
