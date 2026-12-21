@@ -86,7 +86,7 @@ Inverter cloud platforms already let you change settings remotely. That makes an
 | [`tools.py`](tools.py) | The 12 tools the agent may use, their risk levels and the safety rules |
 | [`approval.py`](approval.py) | The human gate: approval card, approve / edit / reject |
 | [`plant.py`](plant.py) | Simulated 10 kWp hybrid solar plant with 5 real-world fault scenarios |
-| [`llm.py`](llm.py) | `chat()` for OpenRouter, Anthropic, OpenAI, Ollama |
+| [`llm.py`](llm.py) | `chat()` for Ollama (local, default for Task 2), OpenRouter, Anthropic, OpenAI |
 | [`ui.py`](ui.py) | Coloured terminal output (shared with Task 1) |
 | [`tests/`](tests/test_solarsentinel.py) | 15 tests for the safety rules and the human gate |
 
@@ -103,8 +103,10 @@ python solarsentinel.py
 # Pick a scenario directly
 python solarsentinel.py -s string_fault
 
-# With a real model: uses Task-1/.env automatically (or create Task-2/.env, same keys)
-#   LLM_PROVIDER=openrouter  OPENROUTER_API_KEY=...  LLM_MODEL=...
+# With a real model: runs locally on Ollama (no API key, no daily limit)
+#   ollama pull qwen3.5:4b
+#   Task-2/.env:  LLM_PROVIDER=ollama  LLM_MODEL=qwen3.5:4b
+#   (optional: LLM_REASONING=on lets Qwen think first, slower; OLLAMA_NUM_CTX=16384)
 
 # Scripted human decisions (for demos/tests): a = approve, r:reason = reject, e:{json} = edit
 python solarsentinel.py -s grid_trip -d 'e:{"kw": 7};r:I will call the owner myself'

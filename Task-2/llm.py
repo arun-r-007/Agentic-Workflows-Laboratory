@@ -8,7 +8,7 @@ Choose a provider with the LLM_PROVIDER environment variable:
   openrouter needs OPENROUTER_API_KEY and LLM_MODEL (e.g. a ":free" model)
   anthropic  needs ANTHROPIC_API_KEY
   openai     needs OPENAI_API_KEY
-  ollama     free local models, needs Ollama running (ollama pull llama3.2)
+  ollama     free local models, needs Ollama running (ollama pull qwen3.5:4b)
 
 Settings are read from Task-2/.env, and if that file is missing, from Task-1/.env,
 so the key you set up for Task 1 works here too.
@@ -133,12 +133,25 @@ def chat(messages: list[dict], system: str) -> str:
         return data["choices"][0]["message"]["content"]
 
     if PROVIDER == "ollama":
+        host = os.getenv("OLLAMA_HOST", "http://localhost:11434").rstrip("/")
+        if not host.startswith("http"):
+            host = "http://" + host
         data = _post(
-            "http://localhost:11434/api/chat",
+            f"{host}/api/chat",
             {"Content-Type": "application/json"},
-            {"model": os.getenv("LLM_MODEL", "llama3.2"), "stream": False,
+            {"model": os.getenv("LLM_MODEL", "qwen3.5:4b"), "stream": False,
+             # Qwen "thinks" before answering by default: slow on a laptop, so off unless asked
+             "think": os.getenv("LLM_REASONING", "off").lower() == "on",
+             # the agent's conversation grows with every tool result: give it room
+             "options": {"num_ctx": int(os.getenv("OLLAMA_NUM_CTX", "16384")),
+                         "temperature": 0.2},
              "messages": [{"role": "system", "content": system}, *messages]},
         )
-        return data["message"]["content"]
+        if "error" in data:
+            raise LLMError(f"Ollama error: {data['error']}")
+        text = data["message"]["content"] or ""
+        if "</think>" in text:          # older models put their thinking inline
+            text = text.split("</think>", 1)[1]
+        return text.strip()
 
     raise LLMError(f"chat() is not used with LLM_PROVIDER={PROVIDER}")
